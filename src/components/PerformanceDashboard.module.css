@@ -1,0 +1,145 @@
+.container {
+  margin: 0 1.25rem 1.25rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+
+.card {
+  padding: 0.875rem 1rem;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.value {
+  margin: 0.25rem 0 0;
+  font-size: 1.375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.unit {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.note {
+  margin: 0.125rem 0 0;
+  font-size: 0.6875rem;
+  color: var(--text-secondary);
+}
+
+.infoBox {
+  padding: 0.875rem 1rem;
+  border-left: 3px solid var(--primary);
+  background: var(--primary-soft);
+  border-radius: 0 10px 10px 0;
+}
+
+.infoTitle {
+  margin: 0 0 0.375rem;
+  font-size: 0.875rem;
+}
+
+.infoText {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.rankCard {
+  padding-top: 0.25rem;
+}
+
+.rankNote {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.rank {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.rank th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  padding: 0.375rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.rank td {
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.num {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.barCol {
+  width: 35%;
+}
+
+.track {
+  height: 8px;
+  background: var(--surface-secondary);
+  border-radius: 4px;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--bar-idle);
+}
+
+.current td {
+  font-weight: 700;
+}
+
+.current .fill {
+  background: var(--primary);
+}

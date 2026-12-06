@@ -1,0 +1,23 @@
+.wrap { position: relative; }
+.svg { display: block; overflow: visible; max-width: 100%; }
+.grid { stroke: var(--grid); stroke-width: 1; }
+.axis { stroke: var(--text-secondary); stroke-width: 1; opacity: 0.6; }
+.tickY { fill: var(--text-secondary); font-size: 11px; text-anchor: end; dominant-baseline: middle; font-variant-numeric: tabular-nums; }
+.tickX { fill: var(--text-secondary); font-size: 11px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.axisLabel { fill: var(--text-secondary); font-size: 12px; text-anchor: middle; }
+.refLabel { fill: var(--text-secondary); font-size: 11px; dominant-baseline: middle; }
+.dot { stroke: var(--surface); stroke-width: 2; }
+.crosshair { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 3 3; }
+.tooltip {
+  position: absolute; top: 8px; pointer-events: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12); padding: 0.5rem 0.625rem; min-width: 200px; font-size: 0.75rem;
+}
+.tipTitle { font-weight: 700; margin-bottom: 0.25rem; }
+.tipRow { display: grid; grid-template-columns: 10px 1fr auto; gap: 0.5rem; align-items: center; padding: 1px 0; }
+.tipRow i { width: 10px; height: 3px; border-radius: 2px; }
+.tipRow .tipRef { opacity: 0.6; }
+.tipRow strong { font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.25rem; padding-left: 72px; }
+.legend span { display: inline-flex; align-items: center; gap: 0.375rem; }
+.legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
