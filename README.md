@@ -1,4 +1,4 @@
-# Sorting Algorithm Visualizer
+# AlgoViz Sort: Sorting Algorithm Visualizer
 
 **See how six sorting algorithms work, step by step, on a real-world hotel catalogue, then measure how they scale.**
 
@@ -7,8 +7,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-60_passing-10b981)
+[![Live demo](https://img.shields.io/badge/demo-algoviz--sort.vercel.app-000000?logo=vercel&logoColor=white)](https://algoviz-sort.vercel.app/)
 
-**Live demo:** https://sorting-algorithm-visualizer-gt9q.vercel.app/
+**🔗 Live demo:** [algoviz-sort.vercel.app](https://algoviz-sort.vercel.app/)
 
 ![Quick Sort mid-run: bars, live pseudocode and counters](docs/screenshots/visualizer.png)
 
@@ -146,7 +147,7 @@ The Vitest suite checks every algorithm against `Array.prototype.sort` on all fi
 | Testing | Vitest |
 | Linting | ESLint 9 + typescript-eslint + React Hooks rules |
 | CI | GitHub Actions: type-check, lint, test, build |
-| Hosting | Vercel |
+| Hosting | Vercel ([algoviz-sort.vercel.app](https://algoviz-sort.vercel.app/)) |
 
 See **[docs/Tech_Stack.docx](docs/Tech_Stack.docx)** for the full breakdown and the reasoning behind each choice.
 
@@ -155,8 +156,8 @@ See **[docs/Tech_Stack.docx](docs/Tech_Stack.docx)** for the full breakdown and 
 Requires Node.js 20.19+ (or 22.12+).
 
 ```bash
-git clone <your-repo-url>
-cd sorting-algorithm-visualizer
+git clone https://github.com/ShreyaJadhav-3/algoviz-sort.git
+cd algoviz-sort
 npm install
 npm run dev          # http://localhost:5173
 ```
